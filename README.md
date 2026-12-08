@@ -82,12 +82,20 @@ if it finds a country, [View Tracker GeoIP](https://github.com/b13/view-tracker-
 skips its lookup. That way the CDN header is used where it exists, and the
 local database is the fallback, for example on a staging system without a CDN.
 
+## Where the Countries Show Up
+
+View Tracker stores the country with each view. [View Tracker Pro](https://b13.com/products/view-tracker-pro-for-typo3?utm_source=readme&utm_medium=referral&utm_campaign=view-tracker-cdn-country)
+shows it in the country widget, the analysis in the backend module, the
+exports, and the mail reports.
+[AI Bot Tracker](https://b13.com/typo3-extensions/ai-bot-tracker?utm_source=readme&utm_medium=referral&utm_campaign=view-tracker-cdn-country)
+uses it for the countries of bot fetches.
+
 ## Credits
 
 View Tracker CDN Country was created by David Steeb and is maintained by
-[b13 GmbH](https://b13.com/?utm_source=view_tracker_cdn_country&utm_medium=readme), Stuttgart, Germany.
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=view-tracker-cdn-country), Stuttgart, Germany.
 
-[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=view_tracker_cdn_country&utm_medium=readme)
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=view-tracker-cdn-country)
 that help us deliver value in client projects. As part of our work, we focus on
 testing and best practices to ensure long-term performance, reliability, and
 results in all our code.
