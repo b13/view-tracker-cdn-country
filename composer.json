@@ -10,11 +10,11 @@
 		"cdn",
 		"country"
 	],
-	"homepage": "https://b13.com",
+	"homepage": "https://github.com/b13/view-tracker-cdn-country",
 	"authors": [
 		{
 			"name": "b13 GmbH",
-			"homepage": "https://b13.com"
+			"homepage": "https://b13.com/?utm_source=packagist&utm_medium=referral&utm_campaign=view-tracker-cdn-country"
 		}
 	],
 	"support": {
