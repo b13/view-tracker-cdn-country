@@ -35,7 +35,7 @@
 	"extra": {
 		"typo3/cms": {
 			"extension-key": "view_tracker_cdn_country",
-			"version": "1.1.0",
+			"version": "1.1.1",
 			"web-dir": ".Build/public",
 			"Package": {
 				"providesPackages": {}
