@@ -18,6 +18,7 @@
 		}
 	],
 	"support": {
+		"docs": "https://b13.com/typo3-extensions/view-tracker/documentation/countries?utm_source=packagist&utm_medium=referral&utm_campaign=view-tracker-cdn-country",
 		"email": "typo3@b13.com",
 		"issues": "https://github.com/b13/view-tracker-cdn-country/issues",
 		"source": "https://github.com/b13/view-tracker-cdn-country"
